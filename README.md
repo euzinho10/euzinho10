@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Olá, eu sou Cauã Costa
+## 🚀 Sobre mim
+- 🎓 Estudante de Desenvolvimento de Sistemas  
+- 💻 Experiência em projetos acadêmicos e pessoais com Java, Python e SQL  
+- 🌱 Atualmente aprendendo sobre desenvolvimento web com React e Node.js  
+- 🎯 Objetivo: atuar como desenvolvedora júnior em empresas de tecnologia  
 
-<!--
-**euzinho10/euzinho10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tecnologias
+- Linguagens: Java, Python, JavaScript  
+- Banco de Dados: MySQL, PostgreSQL  
+- Ferramentas: Git, VS Code  
 
-Here are some ideas to get you started:
+## 📂 Projetos em destaque
+- https://github.com/euzinho10/ciencia-de-dados – Repositório com os projetos realizados na disciplina de ciência de dados.
+- https://github.com/euzinho10/banco-de-dados-3ds – Repositório com os projetos realizados na disciplina de banco de dados.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contato
+- Email: caua.costa10@escola.pr.gov.br  
+- GitHub: https://github.com/euzinho10 
+
+---
+✨ Este README foi pensado para professores e avaliadores, destacando minhas habilidades técnicas e projetos aplicados.
